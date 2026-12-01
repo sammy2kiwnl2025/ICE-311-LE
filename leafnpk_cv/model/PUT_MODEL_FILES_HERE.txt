@@ -1,0 +1,2 @@
+Put leafnpk_cnn.keras and leafnpk_cnn_card.json here.
+They are created by notebook/LeafNPK_CV_CustomCNN.ipynb in your Drive under LeafNPK_CV/app/.

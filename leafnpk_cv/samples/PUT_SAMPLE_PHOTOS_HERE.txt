@@ -1,0 +1,2 @@
+Put the sample leaf photos here.
+They are created by the notebook in your Drive under LeafNPK_CV/app/samples/.
